@@ -1,0 +1,1 @@
+[© 2015-2020 Arnaud Dorthe. All rights reserved] https://sites.google.com/view/abak-consulting/home
